@@ -3,6 +3,13 @@
 Built with Hugo. Content lives in `content/`, layouts in `layouts/`, and styles in
 `assets/css/site.css`. No downloaded fonts or client-side JavaScript.
 
+## Writing guides
+
+- The page menu lists the second and third level headings.
+- `{{< section-links "heading-id" >}}` links to a section's subsections. It only shows when the page menu has no room for
+  them.
+- `{.stacked}` below a table gives each cell its own line on small screens. Use it when the second column holds prose.
+
 ## Local preview
 
 Clone the repository, then run `just serve`.
@@ -25,11 +32,6 @@ Hugo also copies that payload to `/api/v1/public/version` for older app versions
 New clients use `/api/v1/public/version.json` so GitHub Pages serves it as `application/json`.
 
 Deploy the website before releasing an app that uses the new endpoint.
-
-## Design decision
-
-The text-first prototype (variant B) was selected for the 1.0.0 website refresh.
-Both prototypes are archived on the `prototype/site-designs` branch.
 
 ## Links
 
