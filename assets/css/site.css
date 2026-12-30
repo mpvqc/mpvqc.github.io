@@ -312,10 +312,6 @@ main {
     margin: 0;
 }
 
-.workflow strong {
-    font-weight: 900;
-}
-
 @media (max-width: 560px) {
     .workflow li {
         grid-template-columns: 24px 1fr;
