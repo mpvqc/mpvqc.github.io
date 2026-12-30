@@ -1,3 +1,7 @@
 {{ define "main" }}
-  {{ .Content }}
+  <header class="home-header">
+    <h1 id="{{ .Params.headline | anchorize }}">{{ .Params.headline }}</h1>
+    <p class="lead">{{ .Params.lead | .RenderString }}</p>
+  </header>
+  <div class="home-content">{{ .Content }}</div>
 {{ end }}
