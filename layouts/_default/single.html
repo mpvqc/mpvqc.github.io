@@ -1,8 +1,8 @@
 {{ define "main" }}
-  <article>
+  <article class="guide">
     <header class="page-header">
       <h1 id="{{ .Title | anchorize }}">{{ .Title }}</h1>
-      {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+      {{ with .Params.lead | default .Description }}<p class="lead">{{ $.RenderString . }}</p>{{ end }}
     </header>
     {{ if .Fragments.Headings }}
       <aside class="page-toc" aria-label="On this page">

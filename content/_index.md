@@ -9,6 +9,8 @@ description = "Watch a video, take quality control notes, and share a report. Fr
 
 Watch a video, mark what needs fixing, and share a report. mpvQC brings playback and note-taking into one application.
 
+Install for [Windows](/installation/#windows) or [Linux](/installation/#linux).
+
 {{< /intro >}}
 
 {{< figure-dynamic
@@ -19,22 +21,23 @@ Watch a video, mark what needs fixing, and share a report. mpvQC brings playback
     height="1037"
 >}}
 
-{{< install-links >}}
-
 {{< workflow >}}
 
 ## From playback to report
 
 1. **Watch**
 
-   Play your video with the built-in [mpv](https://mpv.io) player.
+   Play your video and subtitles with the built-in [mpv](https://mpv.io) player.
 
 2. **Mark**
 
-   Press a key, choose a comment type, and write a note. Edit, search, or undo comments, and jump back to their video positions.
+   Press a key to add a note. Select a note to jump back to that moment.
 
 3. **Share**
 
-   Export a report, or re-import it later with your video and subtitles. [Custom templates](/export-templates/) control the report format.
+   Export a report or reopen your notes with your video and subtitles.
+   [Custom templates](/export-templates/) let you choose how the report looks.
+   mpvQC saves your notes and timestamps in a
+   [format other tools can read](https://github.com/mpvqc/mpvQC/tree/main/docs/document-format#versioning "File format versions and JSON schemas").
 {role="list"}
 {{< /workflow >}}

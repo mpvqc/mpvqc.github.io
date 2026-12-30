@@ -1,9 +1,20 @@
-<figure class="screenshot">
+{{- define "screenshot-picture" -}}
   <picture>
     <source srcset="{{ .Get "dark-src" | relURL }}" media="(prefers-color-scheme: dark)">
-    <img src="{{ .Get "light-src" | relURL }}" alt="{{ .Get "alt" }}" loading="lazy" decoding="async"
+    <img src="{{ .Get "light-src" | relURL }}" alt="{{ .Get "alt" }}" decoding="async"
       {{- with .Get "width" }} width="{{ . }}"{{ end -}}
       {{- with .Get "height" }} height="{{ . }}"{{ end -}}>
   </picture>
+{{- end -}}
+{{- $id := printf "screenshot-%d" .Ordinal -}}
+<figure class="screenshot">
+  <button type="button" popovertarget="{{ $id }}" aria-label="Enlarge screenshot: {{ .Get "alt" }}">
+    {{ template "screenshot-picture" . }}
+  </button>
+  <div id="{{ $id }}" popover tabindex="0" aria-label="Enlarged screenshot">
+    <button type="button" popovertarget="{{ $id }}" aria-label="Close screenshot">
+      {{ template "screenshot-picture" . }}
+    </button>
+  </div>
   {{ with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
 </figure>

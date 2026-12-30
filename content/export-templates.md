@@ -1,17 +1,10 @@
 ---
 title: "Export templates"
 description: "Choose the format and structure of your quality control reports with Jinja templates."
+lead: "Choose how mpvQC formats your reports with [Jinja templates](https://jinja.palletsprojects.com/en/3.1.x/)."
 date: 2024-03-24T11:30:00+01:00
 draft: false
 ---
-
-mpvQC uses the [Jinja template](https://jinja.palletsprojects.com/en/3.1.x/) engine to customize how QC reports are
-exported: templates control the format and structure of the documents written by the export menu.
-
-Templates are made for human-readable output. If you want to feed QC data into scripts or other tooling, you don't
-need a template: mpvQC saves QC documents in a
-[versioned JSON format](https://github.com/mpvqc/mpvQC/tree/main/docs/document-format) with a JSON Schema per
-version, designed exactly for that.
 
 ## Create a template {#getting-started}
 
@@ -22,7 +15,15 @@ version, designed exactly for that.
 
 Once loaded, your custom template appears as a new entry under **File → Export QC Document**.
 
+For scripts and other tools, use the saved JSON file. Each file includes a version number.
+The [JSON schema for that version](https://github.com/mpvqc/mpvQC/tree/main/docs/document-format#versioning)
+describes how mpvQC stores each note and its timestamp.
+
 ## Template reference
+
+[Report metadata](#report-metadata) [Video](#video) [User](#user)
+[Subtitles](#subtitles) [Comments](#comments) [Filters](#filters)
+{.reference-links}
 
 In addition to standard Jinja expressions, mpvQC provides the following properties and filters:
 
