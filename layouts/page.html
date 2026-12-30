@@ -4,11 +4,11 @@
       <h1 id="{{ .Title | anchorize }}">{{ .Title }}</h1>
       {{ with .Params.lead | default .Description }}<p class="lead">{{ $.RenderString . }}</p>{{ end }}
     </header>
-    {{ if .Fragments.Headings }}
-      <aside class="page-toc" aria-label="On this page">
-        <p>On this page</p>
-        {{ .TableOfContents }}
-      </aside>
+    {{ range .Fragments.Headings }}
+      <nav class="page-toc" aria-labelledby="page-toc-title">
+        <p id="page-toc-title">On this page</p>
+        {{ partial "heading-links.html" .Headings }}
+      </nav>
     {{ end }}
     <div class="page-content">{{ .Content }}</div>
   </article>

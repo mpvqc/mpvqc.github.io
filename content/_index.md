@@ -1,27 +1,17 @@
 +++
 title = "mpvQC"
 description = "Watch a video, take quality control notes, and share a report. Free and open source for Windows and Linux."
+headline = "Quality control notes, right beside your video."
+lead = "Watch a video, mark what needs fixing, and share a report. mpvQC brings playback and note-taking into one application."
 +++
-
-{{< intro >}}
-
-# Quality control notes, right beside your video.
-
-Watch a video, mark what needs fixing, and share a report. mpvQC brings playback and note-taking into one application.
 
 Install for [Windows](/installation/#windows) or [Linux](/installation/#linux).
 
-{{< /intro >}}
-
-{{< figure-dynamic
-    dark-src="/images/mpvQC-dark.webp"
-    light-src="/images/mpvQC-light.webp"
+{{< screenshot
+    light="/images/mpvQC-light.webp"
+    dark="/images/mpvQC-dark.webp"
     alt="mpvQC with video playback and a table of quality control comments"
-    width="1200"
-    height="1037"
 >}}
-
-{{< workflow >}}
 
 ## From playback to report
 
@@ -39,5 +29,4 @@ Install for [Windows](/installation/#windows) or [Linux](/installation/#linux).
    [Custom templates](/export-templates/) let you choose how the report looks.
    mpvQC saves your notes and timestamps in a
    [format other tools can read](https://github.com/mpvqc/mpvQC/tree/main/docs/document-format#versioning "File format versions and JSON schemas").
-{role="list"}
-{{< /workflow >}}
+{.workflow role="list"}

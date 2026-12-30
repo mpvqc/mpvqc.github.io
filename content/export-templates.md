@@ -20,9 +20,7 @@ Once loaded, your custom template appears as a new entry under **File → Export
 
 ## Template reference
 
-[Report metadata](#report-metadata) [Video](#video) [User](#user)
-[Subtitles](#subtitles) [Comments](#comments) [Filters](#filters)
-{.reference-links}
+{{< section-links "template-reference" >}}
 
 In addition to standard Jinja expressions, mpvQC provides the following properties and filters:
 
@@ -75,6 +73,7 @@ In addition to standard Jinja expressions, mpvQC provides the following properti
 | `as_time`         | Converts seconds to `HH:mm:ss` format      | `{{ comment['time'] \| as_time }}` → `00:00:00`                         |
 | `as_time_ms`      | Converts milliseconds to `HH:mm:ss.zzz`    | `{{ comment['time_ms'] \| as_time_ms }}` → `00:15:29.340`               |
 | `as_comment_type` | Translates comment type to user's language | `{{ comment['commentType'] \| as_comment_type }}` → Localized type name |
+{.stacked}
 
 ## Example: the Classic template
 

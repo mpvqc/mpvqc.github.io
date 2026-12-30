@@ -1,0 +1,8 @@
+<ul>
+  {{ range . }}
+    <li>
+      <a href="#{{ .ID }}">{{ .Title | safeHTML }}</a>
+      {{ with where .Headings "Level" "le" 3 }}{{ partial "heading-links.html" . }}{{ end }}
+    </li>
+  {{ end }}
+</ul>

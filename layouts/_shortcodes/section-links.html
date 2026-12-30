@@ -1,0 +1,7 @@
+{{- /* Links to the subsections of the heading with the given ID, for screens where the page menu leaves them out. */ -}}
+{{- $id := .Get 0 -}}
+{{- with index .Page.Fragments.HeadingsMap $id -}}
+  <div class="section-links">{{ partial "heading-links.html" .Headings }}</div>
+{{- else -}}
+  {{- errorf "section-links: no heading %q: %s" $id .Position -}}
+{{- end -}}

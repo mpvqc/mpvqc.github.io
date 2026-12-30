@@ -1,0 +1,22 @@
+{{- define "screenshot-picture" -}}
+  {{- $light := .Get "light" -}}
+  {{- $dark := .Get "dark" -}}
+  {{- $lightSize := images.Config (path.Join "static" $light) -}}
+  {{- $darkSize := images.Config (path.Join "static" $dark) -}}
+  <picture>
+    <source srcset="{{ $dark | relURL }}" media="(prefers-color-scheme: dark)" width="{{ $darkSize.Width }}" height="{{ $darkSize.Height }}">
+    <img src="{{ $light | relURL }}" alt="{{ .Get "alt" }}" width="{{ $lightSize.Width }}" height="{{ $lightSize.Height }}" decoding="async">
+  </picture>
+{{- end -}}
+{{- $id := printf "screenshot-%d" .Ordinal -}}
+<figure class="screenshot">
+  <button type="button" popovertarget="{{ $id }}" aria-label="Enlarge screenshot: {{ .Get "alt" }}">
+    {{ template "screenshot-picture" . }}
+  </button>
+  {{/* A dialog takes keyboard focus when it opens, and stays hidden in browsers without popover support. */}}
+  <dialog id="{{ $id }}" popover aria-label="Enlarged screenshot">
+    <button type="button" popovertarget="{{ $id }}" aria-label="Close screenshot">
+      {{ template "screenshot-picture" . }}
+    </button>
+  </dialog>
+</figure>

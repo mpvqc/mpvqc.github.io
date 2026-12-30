@@ -1,0 +1,2 @@
+{{- /* Code wraps instead of scrolling, so it doesn't need the tab stop that Hugo adds by default. */ -}}
+<pre class="highlight"><code{{ with .Type }} class="language-{{ . }}"{{ end }}>{{ (transform.HighlightCodeBlock .).Inner }}</code></pre>
