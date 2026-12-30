@@ -1,7 +1,10 @@
 ---
 title: "Export templates"
 description: "Choose the format and structure of your quality control reports with Jinja templates."
-lead: "Choose how mpvQC formats your reports with [Jinja templates](https://jinja.palletsprojects.com/en/3.1.x/)."
+lead: >-
+  Use [Jinja templates](https://jinja.palletsprojects.com/en/3.1.x/) to customize your reports.
+  For scripts and other tools, use the saved JSON file directly.
+  [View schemas by version](https://github.com/mpvqc/mpvQC/tree/main/docs/document-format#versioning).
 date: 2024-03-24T11:30:00+01:00
 draft: false
 ---
@@ -14,10 +17,6 @@ draft: false
 4. Restart mpvQC to load the new template
 
 Once loaded, your custom template appears as a new entry under **File → Export QC Document**.
-
-For scripts and other tools, use the saved JSON file. Each file includes a version number.
-The [JSON schema for that version](https://github.com/mpvqc/mpvQC/tree/main/docs/document-format#versioning)
-describes how mpvQC stores each note and its timestamp.
 
 ## Template reference
 
