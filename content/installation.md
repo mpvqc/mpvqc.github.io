@@ -1,6 +1,5 @@
 ---
 title: "Installation and updating"
-description: "Get mpvQC running on Windows or Linux, then keep it up to date."
 draft: false
 ---
 
